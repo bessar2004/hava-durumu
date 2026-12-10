@@ -17,7 +17,7 @@ function App() {
       return;
     }
 
-    const apiKey = "cd05dbb0e262ee4efe1431011910017c"; 
+    const apiKey = import.meta.env.VITE_OPENWEATHER_API_KEY;
     const url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric&lang=tr`;
  
     // burada verileri cekiyoruz 
