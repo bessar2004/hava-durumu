@@ -75,7 +75,9 @@ Uygulama, OpenWeatherMap Current Weather Data servisini kullanır. API isteği `
 https://api.openweathermap.org/data/2.5/weather?q={city}&appid={apiKey}&units=metric&lang=tr
 ```
 
-Güvenlik açısından API anahtarının ileride `.env` dosyasına taşınması daha uygun olacaktır.
+API anahtarı kodda tutulmaz. `.env.example` dosyasını `.env` adıyla kopyalayıp kendi OpenWeatherMap anahtarınızı yazın. `.env` dosyası depoya eklenmez.
+
+Not: Vite, `VITE_` ile başlayan değişkenleri derlenen dosyalara gömer. Yayınlanan bir sitede anahtarı gizlemek için istek bir backend üzerinden yapılmalıdır.
 
 ## Geliştirme Amacı
 
